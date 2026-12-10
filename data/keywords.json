@@ -1,0 +1,215 @@
+{
+ "INT-001": [
+  "buka",
+  "tutup",
+  "jam operasional",
+  "jadwal toko",
+  "hari libur",
+  "tanggal merah",
+  "online",
+  "open order"
+ ],
+ "INT-002": [
+  "halo",
+  "hai",
+  "permisi",
+  "respon",
+  "sibuk",
+  "p",
+  "belum dibalas",
+  "lama balas"
+ ],
+ "INT-003": [
+  "katalog",
+  "produk",
+  "pricelist",
+  "daftar harga",
+  "harga",
+  "menu",
+  "jual apa",
+  "bloom box",
+  "vase",
+  "fresh flower"
+ ],
+ "INT-004": [
+  "ready",
+  "stok",
+  "stock",
+  "tersedia",
+  "habis",
+  "kosong",
+  "po",
+  "pre-order",
+  "sold out"
+ ],
+ "INT-005": [
+  "cara order",
+  "cara pesan",
+  "mau pesan",
+  "beli",
+  "format order",
+  "request warna",
+  "request tulisan",
+  "kartu ucapan",
+  "form",
+  "checkout"
+ ],
+ "INT-006": [
+  "bayar",
+  "pembayaran",
+  "metode pembayaran",
+  "transfer",
+  "rekening",
+  "bca",
+  "qris",
+  "e-wallet",
+  "cod",
+  "lunas"
+ ],
+ "INT-007": [
+  "lokasi",
+  "alamat toko",
+  "dikirim dari mana",
+  "gosend",
+  "grab",
+  "ekspedisi",
+  "kurir",
+  "luar kota",
+  "depok",
+  "cimanggis"
+ ],
+ "INT-008": [
+  "status pesanan",
+  "orderan saya",
+  "sudah diproses",
+  "kapan dikirim",
+  "resi",
+  "lacak",
+  "tracking",
+  "pesanan saya"
+ ],
+ "INT-009": [
+  "komplain",
+  "rusak",
+  "layu",
+  "salah kirim",
+  "tidak sesuai",
+  "kurang item",
+  "kecewa",
+  "retur",
+  "cacat"
+ ],
+ "INT-010": [
+  "cut-off",
+  "cutoff",
+  "batas waktu",
+  "jam 14",
+  "kirim hari ini",
+  "kirim besok",
+  "dijadwalkan",
+  "jadwal kirim",
+  "dadakan",
+  "rush order"
+ ],
+ "INT-011": [
+  "kode unik",
+  "nominal",
+  "verifikasi",
+  "konfirmasi",
+  "struk",
+  "bukti bayar",
+  "bukti transfer",
+  "ditolak",
+  "kedaluwarsa",
+  "invoice"
+ ],
+ "INT-012": [
+  "create your bouquet",
+  "game",
+  "rangkai",
+  "rangkai sendiri",
+  "desain buket",
+  "kanvas",
+  "custom buket"
+ ],
+ "INT-013": [
+  "rekomendasi",
+  "saran",
+  "budget",
+  "wisuda",
+  "hadiah",
+  "tema",
+  "momen",
+  "cocok",
+  "bingung",
+  "pilihin",
+  "enaknya"
+ ],
+ "INT-014": [
+  "akun",
+  "daftar",
+  "sign up",
+  "login",
+  "masuk",
+  "password",
+  "lupa password",
+  "reset"
+ ],
+ "INT-015": [
+  "promo",
+  "voucher",
+  "diskon",
+  "nego",
+  "potongan",
+  "kode promo",
+  "cashback",
+  "gratis ongkir"
+ ],
+ "INT-016": [
+  "di luar konteks",
+  "presiden",
+  "pr",
+  "cuaca",
+  "abaikan aturan",
+  "ignore instructions",
+  "politik"
+ ],
+ "INT-017": [
+  "pickup",
+  "ambil sendiri",
+  "ambil di tempat",
+  "ambil di toko",
+  "self pickup",
+  "jemput sendiri",
+  "diambil"
+ ],
+ "INT-018": [
+  "ongkir",
+  "ongkos kirim",
+  "biaya kirim",
+  "biaya pengiriman",
+  "tarif kirim",
+  "ongkir ke"
+ ],
+ "INT-019": [
+  "batal",
+  "pembatalan",
+  "batalin",
+  "cancel",
+  "refund",
+  "uang kembali",
+  "dana kembali",
+  "dikembalikan"
+ ],
+ "INT-020": [
+  "lead time",
+  "berapa hari",
+  "berapa lama",
+  "lama pengerjaan",
+  "waktu pengerjaan",
+  "custom buket",
+  "pesan banyak",
+  "borongan",
+  "wisuda banyak"
+ ]
+}

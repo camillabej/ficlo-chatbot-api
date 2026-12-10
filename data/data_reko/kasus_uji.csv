@@ -1,0 +1,15 @@
+id,budget,tema,momen,catatan,harapan,field_error,keterangan
+U01,350000,wisuda,Wisuda,,ok,,Contoh dari project plan: budget Rp350.000 dan tema wisuda
+U02,350rb,Romantis,Anniversary,,ok,,Budget format singkat rb
+U03,Rp 150.000,Manis (Pastel),Ulang Tahun,untuk adik,ok,,Budget format rupiah dengan titik
+U04,,Romantis,Wisuda,,ditolak,budget,Budget kosong
+U05,150000,,Wisuda,,ditolak,tema,Tema kosong
+U06,150000,Romantis,   ,,ditolak,momen,Momen hanya spasi
+U07,,,,,ditolak,budget|tema|momen,Semua kosong
+U08,0,Romantis,Wisuda,,ditolak,budget,Budget nol
+U09,-5000,Romantis,Wisuda,,ditolak,budget,Budget negatif
+U10,abc,Romantis,Wisuda,,ditolak,budget,Budget bukan angka
+U11,150000,!!!,Wisuda,,ditolak,tema,Tema hanya simbol
+U12,10000,Romantis,Wisuda,,ok,,Budget di bawah harga termurah: tetap dijawab dengan opsi termurah dan catatan
+U13,200000,pastel biru,Wedding,,ok,,Tema bebas dan momen sebagian
+U14,150jt,Elegan & Mewah,Grand Opening,,ok,,Budget sangat besar

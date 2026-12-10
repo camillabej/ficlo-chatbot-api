@@ -1,0 +1,14 @@
+ID_Produk,Nama_Produk,Kategori,Kategori_Tampilan,Deskripsi,Deskripsi_Konsumen,Harga_Jual,Stok_Saat_Ini,Status_Stok,Status
+PRD001,Bouquet Mawar Merah,Flower Bouquet,Buket Bunga Segar,Bouquet mawar merah fresh ukuran medium,Buket mawar merah segar ukuran medium. Pilihan klasik untuk mengungkapkan rasa sayang.,200000,5,Aman,Aktif
+PRD002,Bouquet Aster,Flower Bouquet,Buket Bunga Segar,Bouquet aster fresh flowers ukuran medium,"Buket bunga aster segar ukuran medium. Tampilannya sederhana dan manis, pas untuk hadiah yang hangat.",110000,5,Aman,Aktif
+PRD003,Bouquet Thumbelina,Flower Bouquet,Buket Bunga Segar,Bouquet thumbelina fresh flowers,Buket bunga Thumbelina segar. Tampil lembut dan manis untuk hadiah yang spesial.,180000,5,Aman,Aktif
+PRD004,Bouquet Mawar 10 Tangkai,Flower Bouquet,Buket Bunga Segar,Bouquet mawar fresh flowers 10 tangkai,Buket 10 tangkai mawar segar. Praktis dan berkesan untuk orang tersayang.,300000,5,Aman,Aktif
+PRD005,Thumbelina XS,Artificial Flower,Buket Bunga Artifisial,Thumbelina artificial pink,"Buket Thumbelina artifisial warna pink ukuran XS. Tidak layu, jadi bisa disimpan sebagai kenang-kenangan.",125000,10,Aman,Aktif
+PRD006,Thumbelina Small,Artificial Flower,Buket Bunga Artifisial,Thumbelina pink,Buket Thumbelina artifisial warna pink ukuran small. Tidak layu dan bisa dipajang lama.,195000,10,Aman,Aktif
+PRD007,Thumbelina Medium,Artificial Flower,Buket Bunga Artifisial,Thumbelina pink,"Buket Thumbelina artifisial warna pink ukuran medium. Tidak layu, pas untuk hadiah wisuda atau momen penting.",295000,10,Aman,Aktif
+PRD008,Bouquet Snack Small,Snack Bouquet,Buket Snack,Snack ungu small,Buket snack ukuran small dengan nuansa ungu. Hadiah praktis berisi camilan favorit.,40000,5,Aman,Aktif
+PRD009,Bouquet Snack Medium,Snack Bouquet,Buket Snack,Snack biru medium,Buket snack ukuran medium dengan nuansa biru. Hadiah praktis berisi camilan untuk dinikmati bersama.,85000,5,Aman,Aktif
+PRD010,Bouquet Snack Large,Snack Bouquet,Buket Snack,Snack large,Buket snack ukuran large. Cocok untuk berbagi dengan banyak orang.,350000,5,Aman,Aktif
+PRD011,Jasa Money Bucket 10 Lembar,Money Bouquet,Buket Uang,Jasa money bucket 10 lembar,Jasa merangkai 10 lembar uang menjadi money bucket yang cantik. Hadiah praktis yang selalu bermanfaat.,120000,10,Aman,Aktif
+PRD012,Jasa Money Bucket 20 Lembar,Money Bouquet,Buket Uang,Jasa money bucket 20 lembar,Jasa merangkai 20 lembar uang menjadi money bucket yang cantik. Hadiah praktis yang selalu bermanfaat.,150000,10,Aman,Aktif
+PRD013,Jasa Money Bucket 30 Lembar,Money Bouquet,Buket Uang,Jasa money bucket 30 lembar,Jasa merangkai 30 lembar uang menjadi money bucket yang cantik. Hadiah praktis yang selalu bermanfaat.,170000,10,Aman,Aktif
